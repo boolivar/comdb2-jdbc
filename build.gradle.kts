@@ -49,9 +49,17 @@ tasks {
                 rename { "LICENSE" }
                 into("licenses/protobuf")
             }
+            from(resources.text.fromUri("https://raw.githubusercontent.com/qos-ch/slf4j/v_${libs.slf4j.get().version}/LICENSE.txt")) {
+                rename { "LICENSE" }
+                into("licenses/slf4j")
+            }
         }
     }
     withType<Jar>() {
+        manifest.attributes(
+            "Implementation-Title" to project.name,
+            "Implementation-Version" to project.version.toString(),
+        )
         into("META-INF") {
             from("LICENSE")
             from("comdb2/LICENSE") {
@@ -89,6 +97,7 @@ sourceSets {
 
 dependencies {
     implementation(libs.protobuf)
+    implementation(libs.slf4j)
 }
 
 publishing {
