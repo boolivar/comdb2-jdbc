@@ -12,13 +12,13 @@ maven:
 <dependency>
     <groupId>io.github.boolivar.comdb2</groupId>
     <artifactId>comdb2-jdbc</artifactId>
-    <version>8.1.1</version>
+    <version>8.2.0</version>
 </dependency>
 ```
 
 gradle:
 ```gradle
-implementation("io.github.boolivar.comdb2:comdb2-jdbc:8.1.1")
+implementation("io.github.boolivar.comdb2:comdb2-jdbc:8.2.0")
 ```
 <!-- x-release-please-end -->
 ## Standalone distribution

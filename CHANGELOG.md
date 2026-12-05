@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.2.0](https://github.com/boolivar/comdb2-jdbc/compare/8.1.1...8.2.0) (2026-12-05)
+
+
+### Features
+
+* update Comdb2 JDBC to 8.2 ([#9](https://github.com/boolivar/comdb2-jdbc/issues/9)) ([7f6a4cd](https://github.com/boolivar/comdb2-jdbc/commit/7f6a4cdb8d888c9b008e91473325e91235206f53))
+
 ## [8.1.1](https://github.com/boolivar/comdb2-jdbc/compare/8.1.0...8.1.1) (2026-12-05)
 
 
