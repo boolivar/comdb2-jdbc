@@ -3,6 +3,7 @@ axion-plugin = "1.21.0"
 protobuf-plugin = "0.9.5"
 shadow-plugin = "9.2.2"
 protobuf = "3.25.8"
+slf4j = "1.7.36"
 publish-plugin = "0.1.0"
 
 [plugins]
@@ -14,3 +15,4 @@ publish = { id = "io.github.boolivar.sonatype-portal-publish", version.ref = "pu
 [libraries]
 protoc = { module = "com.google.protobuf:protoc", version.ref = "protobuf" }
 protobuf = { module = "com.google.protobuf:protobuf-java", version.ref = "protobuf" }
+slf4j = { module = "org.slf4j:slf4j-api", version.ref = "slf4j" }

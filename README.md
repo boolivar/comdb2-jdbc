@@ -42,7 +42,9 @@ Download `-standalone` jar from [releases page](https://github.com/boolivar/comd
 ## License
 Distribution and code in this repository licensed under the MIT License: [LICENSE](LICENSE)  
 Original sources licensed under the Apache License, Version 2.0: [LICENSE](https://github.com/bloomberg/comdb2/blob/main/LICENSE)  
-Standalone distribution includes protobuf-java binaries licensed under 3-Clause BSD License: [LICENSE](https://github.com/protocolbuffers/protobuf/blob/main/LICENSE) 
+Standalone distribution includes protobuf-java binaries licensed under 3-Clause BSD License: [LICENSE](https://github.com/protocolbuffers/protobuf/blob/main/LICENSE)
+
+Standalone distribution also includes SLF4J API binaries licensed under the MIT License: [LICENSE](https://www.slf4j.org/license.html).
 
 ## Unofficial build notice
 This is an unofficial build of Bloomberg comdb2 JDBC driver. It is not produced, maintained, endorsed, or supported by Bloomberg L.P. or any of their affiliates.
