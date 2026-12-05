@@ -1,5 +1,12 @@
 # Changelog
 
+## [8.1.1](https://github.com/boolivar/comdb2-jdbc/compare/8.1.0...8.1.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* correct JDBC artifact publishing ([9d5065d](https://github.com/boolivar/comdb2-jdbc/commit/9d5065d89d630980a5de3e7df0ff8d50aadb138b))
+
 ## [8.1.0](https://github.com/boolivar/comdb2-jdbc/compare/8.0.0...8.1.0) (2026-01-03)
 
 
