@@ -23,21 +23,21 @@ implementation("io.github.boolivar.comdb2:comdb2-jdbc:8.1.0")
 <!-- x-release-please-end -->
 ## Standalone distribution
 For database managers such as DBeaver that expect a single JAR file, use a standalone (fat/uber) JAR that bundles this driver and any required dependencies.
-Download from [releases page](https://github.com/boolivar/comdb2-jdbc/releases) or from [Maven Central](https://repo1.maven.org/maven2/io/github/boolivar/comdb2/comdb2-jdbc/) by `-standalone` classifier.
+Download `-standalone` jar from [releases page](https://github.com/boolivar/comdb2-jdbc/releases).
 
 ### Using the driver in DBeaver example
 > [!NOTE]
 > DBeaver supports maven dependencies with transitives. This is just a configuration example.  
 > Use `Driver Manager` -> `Libraries` -> `Add Artifacts` to specify driver coordinates.
 
-Download the standalone JAR.  
-Open DBeaver -> `Database` -> `Driver Manager`.  
-Click `New` to create a driver entry.  
-Give it a name (e.g., comdb2).  
-Add the standalone JAR file to the driver libraries.  
-Driver class: click `Find Class` and select `com.bloomberg.comdb2.jdbc.Driver`.  
-URL template (example pattern): `jdbc:comdb2://{host}[:{port}]/[{database}]`  
-Create new database connection using comdb2 driver.
+1. Download the standalone JAR.  
+1. Open DBeaver -> `Database` -> `Driver Manager`.  
+1. Click `New` to create a driver entry.  
+1. Give it a name (e.g., comdb2).  
+1. Add the standalone JAR file to the driver libraries.  
+1. Driver class: click `Find Class` and select `com.bloomberg.comdb2.jdbc.Driver`.  
+1. URL template (example pattern): `jdbc:comdb2://{host}[:{port}]/[{database}]`  
+1. Create new database connection using comdb2 driver.
 
 ## License
 Distribution and code in this repository licensed under the MIT License: [LICENSE](LICENSE)  
